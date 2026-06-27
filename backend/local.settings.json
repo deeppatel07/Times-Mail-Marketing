@@ -1,0 +1,22 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "DATABASE_URL": "postgresql://postgres.ivhguvkisxorwizfqudz:Deeppatel%400711@aws-1-ap-northeast-1.pooler.supabase.com:6543/postgres?pgbouncer=true&connection_limit=1",
+    "SUPABASE_URL": "https://ivhguvkisxorwizfqudz.supabase.co",
+    "SUPABASE_ANON_KEY": "sb_publishable_bY9IZ4wlhIwur7XPBo8QEw_Kus6ldei",
+    "SUPABASE_SERVICE_ROLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml2aGd1dmtpc3hvcndpemZxdWR6Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4MjU0NDk4MiwiZXhwIjoyMDk4MTIwOTgyfQ.v96yek36Mq7mfwTbmy0fNUqu3pGg4nlEQCHkX-oDZ7I",
+    "JWT_SECRET": "your-jwt-secret-change-in-production",
+    "JWT_EXPIRES_IN": "24h",
+    "AWS_REGION": "ap-south-1",
+    "AWS_ACCESS_KEY_ID": "your-access-key",
+    "AWS_SECRET_ACCESS_KEY": "your-secret-key",
+    "SES_FROM_EMAIL": "dp07112003@gmail.com",
+    "SMTP_HOST": "smtp.gmail.com",
+    "SMTP_PORT": "587",
+    "SMTP_USER": "dp07112003@gmail.com",
+    "SMTP_PASS": "pduv rddp owqj crex",
+    "FRONTEND_URL": "http://localhost:5173"
+  }
+}
